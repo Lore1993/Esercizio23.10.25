@@ -1,0 +1,43 @@
+/*
+1 creazione del testo e formattazione di 1 parola da far ruotare
+2 inserimento delle altre 2 parole
+3 sovrapporre le 3 parole
+4 mostrare 1 parola e nascondere le altre 2
+5 animare 1 parola (fadein - fadeout con spostamento)
+6 animare le altre 2 parole
+7 ritardare progressivamente l'animazione delle altre 2 parole 
+*/
+
+@keyframes scorrimentoLento {
+      0%   { transform: translateY(-50px); opacity: 0; }
+  50%  { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(50px); opacity: 0; }
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#testoAlternato {
+    border: 2px solid black;
+    padding: 10px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 650;
+    font-size: 1.5rem;
+    text-align: center;
+    min-height: 2em;
+  text-align: center;
+  position: relative;
+}
+.parole {color: silver;
+display: inline-block;
+  opacity: 0;
+  position: relative;}
+
+  .word{color: silver;
+    display: inline-block;
+  opacity: 0;
+  position: relative;}
